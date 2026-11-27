@@ -1355,7 +1355,7 @@
     "id": 461,
     "image": "collectibles/461.png",
     "boost": [
-      "+0.5 Overnight Crops"
+      "+0.5 Wheat, Radish, Turnip, Kale, Artichoke, Rice, Barley"
     ]
   },
   "Basic Scarecrow": {
@@ -1624,8 +1624,7 @@
     "id": 495,
     "image": "collectibles/495.webp",
     "boost": [
-      "2x Growth Speed in Greenhouse",
-      "x0.5 Growth Time in Greenhouse"
+      "2x Growth Speed in Greenhouse"
     ]
   },
   "Soybliss": {
@@ -1869,8 +1868,7 @@
     "id": 631,
     "image": "collectibles/631.png",
     "boost": [
-      "2x Crop Plot Growth Speed",
-      "x0.5 Crop Plot Growth Time"
+      "2x Crop Plot Growth Speed"
     ]
   },
   "Fishing Lure": {
@@ -4644,8 +4642,7 @@
     "id": 2071,
     "image": "collectibles/2071.webp",
     "boost": [
-      "2x Cooking Speed",
-      "x0.5 Cooking Time"
+      "2x Cooking Speed"
     ]
   },
   "Harvest Hourglass": {
@@ -4653,8 +4650,7 @@
     "id": 2072,
     "image": "collectibles/2072.webp",
     "boost": [
-      "1.35x Crop Growth Speed",
-      "x0.75 Crop Growth Time"
+      "1.35x Crop Growth Speed"
     ]
   },
   "Timber Hourglass": {
@@ -4662,8 +4658,7 @@
     "id": 2073,
     "image": "collectibles/2073.webp",
     "boost": [
-      "1.35x Tree Recovery Speed",
-      "x0.75 Tree Recovery Time (4hrs)"
+      "1.35x Tree Recovery Speed"
     ]
   },
   "Ore Hourglass": {
@@ -4671,8 +4666,7 @@
     "id": 2074,
     "image": "collectibles/2074.webp",
     "boost": [
-      "2x Mineral Recovery Speed",
-      "x0.5 Mineral Recovery Time"
+      "2x Mineral Recovery Speed"
     ]
   },
   "Orchard Hourglass": {
@@ -4680,8 +4674,7 @@
     "id": 2075,
     "image": "collectibles/2075.webp",
     "boost": [
-      "1.35x Fruit Growth Speed",
-      "x0.75 Fruit Growth Time"
+      "1.35x Fruit Growth Speed"
     ]
   },
   "Blossom Hourglass": {
@@ -4689,8 +4682,7 @@
     "id": 2076,
     "image": "collectibles/2076.webp",
     "boost": [
-      "1.35x Flower Growth Speed",
-      "x0.75 Flower Growth Time"
+      "1.35x Flower Growth Speed"
     ]
   },
   "Fisher's Hourglass": {
@@ -7188,7 +7180,6 @@
     "image": "collectibles/2650.webp",
     "boost": [
       "1.35x Crafting Box Speed",
-      "x0.75 Crafting Box Time",
       "10% chance to instantly craft a recipe"
     ]
   },
@@ -7197,8 +7188,7 @@
     "id": 2651,
     "image": "collectibles/2651.webp",
     "boost": [
-      "1.25x Cooking Speed",
-      "x0.8 Cooking Time"
+      "1.25x Cooking Speed"
     ]
   },
   "Hound Shrine": {
@@ -7215,7 +7205,6 @@
     "image": "collectibles/2653.webp",
     "boost": [
       "1.35x Oil Recovery Speed",
-      "x0.75 Oil Recovery Time",
       "+15 Oil every 3rd drill"
     ]
   },
@@ -7229,8 +7218,7 @@
       "+1 Wood",
       "+1 Stone",
       "+1 Flower",
-      "2x Cooking Speed",
-      "x0.5 Cooking Time"
+      "2x Cooking Speed"
     ]
   },
   "Mole Shrine": {
@@ -7239,11 +7227,8 @@
     "image": "collectibles/2655.webp",
     "boost": [
       "1.35x Iron Recovery Speed",
-      "x0.75 Iron Recovery Time",
       "1.35x Gold Recovery Speed",
-      "x0.75 Gold Recovery Time",
-      "1.35x Crimstone Recovery Speed",
-      "x0.75 Crimstone Recovery Time"
+      "1.35x Crimstone Recovery Speed"
     ]
   },
   "Bear Shrine": {
@@ -7261,9 +7246,7 @@
     "image": "collectibles/2657.webp",
     "boost": [
       "1.5x Greenhouse Growth Speed",
-      "x0.67 Greenhouse Growth Time",
-      "1.11x Crop Machine Growth Speed",
-      "x0.9 Crop Machine Growth Time"
+      "1.11x Crop Machine Growth Speed"
     ]
   },
   "Moth Shrine": {
@@ -7272,7 +7255,6 @@
     "image": "collectibles/2658.webp",
     "boost": [
       "1.35x Flower Growth Speed",
-      "x0.75 Flower Growth Time",
       "20% chance to get +1 Flower"
     ]
   },
@@ -7289,8 +7271,7 @@
     "id": 2660,
     "image": "collectibles/2660.webp",
     "boost": [
-      "1.35x Plot Crop Growth Speed",
-      "x0.75 Plot Crop Growth Time"
+      "1.35x Plot Crop Growth Speed"
     ]
   },
   "Toucan Shrine": {
@@ -7298,8 +7279,7 @@
     "id": 2661,
     "image": "collectibles/2661.webp",
     "boost": [
-      "1.35x Fruit Patch Growth Speed",
-      "x0.75 Fruit Patch Growth Time"
+      "1.35x Fruit Patch Growth Speed"
     ]
   },
   "Collie Shrine": {
@@ -7308,9 +7288,7 @@
     "image": "collectibles/2662.webp",
     "boost": [
       "1.35x Cow Sleep Speed",
-      "x0.75 Cow Sleep Time",
       "1.35x Sheep Sleep Speed",
-      "x0.75 Sheep Sleep Time",
       "x0.95 Feed to feed barn animals"
     ]
   },
@@ -7320,9 +7298,7 @@
     "image": "collectibles/2663.webp",
     "boost": [
       "1.35x Tree Recovery Speed",
-      "x0.75 Tree Recovery Time",
-      "1.35x Stone Recovery Speed",
-      "x0.75 Stone Recovery Time"
+      "1.35x Stone Recovery Speed"
     ]
   },
   "Bantam Shrine": {
@@ -7331,7 +7307,6 @@
     "image": "collectibles/2664.webp",
     "boost": [
       "1.35x Chicken Sleep Speed",
-      "x0.75 Chicken Sleep Time",
       "x0.95 Feed to feed chickens"
     ]
   },
@@ -7767,8 +7742,7 @@
     "id": 2982,
     "image": "collectibles/2982.webp",
     "boost": [
-      "1.25x Greenhouse Pot Growth Speed",
-      "x0.8 Greenhouse Pot Growth Time"
+      "1.25x Greenhouse Pot Growth Speed"
     ]
   },
   "Greenhouse Goodie": {
@@ -8710,6 +8684,48 @@
     "collection": "collectibles",
     "id": 3277,
     "image": "collectibles/3277.webp",
+    "boost": null
+  },
+  "Sandbag": {
+    "collection": "collectibles",
+    "id": 3278,
+    "image": "collectibles/3278.webp",
+    "boost": null
+  },
+  "Balk": {
+    "collection": "collectibles",
+    "id": 3279,
+    "image": "collectibles/3279.webp",
+    "boost": null
+  },
+  "Pest Smoker": {
+    "collection": "collectibles",
+    "id": 3280,
+    "image": "collectibles/3280.webp",
+    "boost": null
+  },
+  "Thaw Stone": {
+    "collection": "collectibles",
+    "id": 3281,
+    "image": "collectibles/3281.webp",
+    "boost": null
+  },
+  "Merino Wool Insulation": {
+    "collection": "collectibles",
+    "id": 3282,
+    "image": "collectibles/3282.webp",
+    "boost": null
+  },
+  "Shade Cloth": {
+    "collection": "collectibles",
+    "id": 3283,
+    "image": "collectibles/3283.webp",
+    "boost": null
+  },
+  "Wildflower Lure": {
+    "collection": "collectibles",
+    "id": 3284,
+    "image": "collectibles/3284.webp",
     "boost": null
   },
   "Pumpkin Soup": {
