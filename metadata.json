@@ -8690,43 +8690,57 @@
     "collection": "collectibles",
     "id": 3278,
     "image": "collectibles/3278.webp",
-    "boost": null
+    "boost": [
+      "Flood"
+    ]
   },
   "Balk": {
     "collection": "collectibles",
     "id": 3279,
     "image": "collectibles/3279.webp",
-    "boost": null
+    "boost": [
+      "Tornado"
+    ]
   },
   "Pest Smoker": {
     "collection": "collectibles",
     "id": 3280,
     "image": "collectibles/3280.webp",
-    "boost": null
+    "boost": [
+      "Insect Plague"
+    ]
   },
   "Thaw Stone": {
     "collection": "collectibles",
     "id": 3281,
     "image": "collectibles/3281.webp",
-    "boost": null
+    "boost": [
+      "Great Freeze"
+    ]
   },
   "Merino Wool Insulation": {
     "collection": "collectibles",
     "id": 3282,
     "image": "collectibles/3282.webp",
-    "boost": null
+    "boost": [
+      "Heavy Rains"
+    ]
   },
   "Shade Cloth": {
     "collection": "collectibles",
     "id": 3283,
     "image": "collectibles/3283.webp",
-    "boost": null
+    "boost": [
+      "Sun Shower"
+    ]
   },
   "Wildflower Lure": {
     "collection": "collectibles",
     "id": 3284,
     "image": "collectibles/3284.webp",
-    "boost": null
+    "boost": [
+      "Bee Migration"
+    ]
   },
   "Pumpkin Soup": {
     "image": "consumables/501.png"
